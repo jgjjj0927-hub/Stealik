@@ -1,45 +1,18 @@
- import subprocess, sys, os
+C:\Users\User\Stealik-main\build>python build_client.py
+  File "C:\Users\User\Stealik-main\build\build_client.py", line 1
+    import subprocess, sys, os
+IndentationError: unexpected indent
 
-CMD = [
-    sys.executable, "-m", "nuitka",
-    "--standalone", "--onefile",
-    "--windows-console-mode=disable",
-    "--output-filename=client.exe",
-    "--include-package=common",
-    "--include-package=client",
-    "--include-package=client.stealer",
-    "--include-package=client.rat",
-    "--include-package=Crypto",
-    "--include-package=sounddevice",
-    "--include-package=cv2",
-    "--include-package=PIL",
-    "--include-package=mss",
-    "--include-package=pyautogui",
-    "--include-package=pyperclip",
-    "client/main.py",
-]
+C:\Users\User\Stealik-main\build>python build_server.py
+Nuitka-Options: Used command line options:
+Nuitka-Options:   --standalone --onefile --windows-console-mode=disable --output-filename=server.exe --include-package=common
+Nuitka-Options:   --include-package=server --include-package=server.ui --include-package=PyQt6 server/main.py
+FATAL: Error, file 'server\main.py' is not found.
+Traceback (most recent call last):
+  File "C:\Users\User\Stealik-main\build\build_server.py", line 18, in <module>
+    subprocess.run(CMD, check=True)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', '-m', 'nuitka', '--standalone', '--onefile', '--windows-console-mode=disable', '--output-filename=server.exe', '--include-package=common', '--include-package=server', '--include-package=server.ui', '--include-package=PyQt6', 'server/main.py']' returned non-zero exit status 1.
 
-if os.path.isfile("assets/icon.ico"):
-    CMD.insert(4, "--windows-icon-from-ico=assets/icon.ico")
-
-subprocess.run(CMD, check=True)
-
-
-import subprocess, sys, os
-
-CMD = [
-    sys.executable, "-m", "nuitka",
-    "--standalone", "--onefile",
-    "--windows-console-mode=disable",
-    "--output-filename=server.exe",
-    "--include-package=common",
-    "--include-package=server",
-    "--include-package=server.ui",
-    "--include-package=PyQt6",
-    "server/main.py",
-]
-
-if os.path.isfile("assets/icon.ico"):
-    CMD.insert(4, "--windows-icon-from-ico=assets/icon.ico")
-
-subprocess.run(CMD, check=True)
+C:\Users\User\Stealik-main\build>

@@ -1,7 +1,4 @@
-C:\Users\User\Stealik-main>python client/main.py
 Traceback (most recent call last):
-  File "C:\Users\User\Stealik-main\client\main.py", line 2, in <module>
-    from common.net import send_message, send_document
-ModuleNotFoundError: No module named 'common.net'
-
-C:\Users\User\Stealik-main>
+  File "C:\Users\User\Stealik-main\common\net.py", line 2, in <module>
+    from common.config import BOT_TOKEN, ADMIN_CHAT_ID
+ModuleNotFoundError: No module named 'common.config'

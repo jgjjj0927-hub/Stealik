@@ -1,0 +1,10 @@
+requests
+pycryptodome
+pyautogui
+pyperclip
+mss
+opencv-python
+sounddevice
+PyQt6
+Pillow
+nuitka

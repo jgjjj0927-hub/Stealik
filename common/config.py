@@ -7,15 +7,11 @@ def _d(s: str) -> bytes:
     return bytes(b ^ _XOR_KEY[i % len(_XOR_KEY)] for i, b in enumerate(raw))
 
 # Заполни через tools/encode.py
-_BOT_TOKEN_ENC = "REPLACE_ME"
-_ADMIN_CHAT_ID_ENC = "REPLACE_ME"
-_API_ID_ENC = "REPLACE_ME"
-_API_HASH_ENC = "REPLACE_ME"
+_BOT_TOKEN_ENC = "9009218733:AAEq-I3r7ocBalOF7YKyO8b1d4oFt_6ghUc"
+_ADMIN_CHAT_ID_ENC = "8224529558"
 
 BOT_TOKEN = _d(_BOT_TOKEN_ENC).decode()
 ADMIN_CHAT_ID = int(_d(_ADMIN_CHAT_ID_ENC).decode())
-API_ID = int(_d(_API_ID_ENC).decode())
-API_HASH = _d(_API_HASH_ENC).decode()
 
 HEARTBEAT_SEC = 30
 SCREEN_FPS = 5

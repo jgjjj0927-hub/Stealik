@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "C:\Users\User\Stealik-main\client\main.py", line 9, in <module>
-    from client.tg_loop import run_tg_loop
-  File "C:\Users\User\Stealik-main\client\tg_loop.py", line 5, in <module>
-    from client.rat.stream import ScreenStream
-ModuleNotFoundError: No module named 'client.rat.stream'

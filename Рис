@@ -1,1 +1,2 @@
-for /d /r . %d in (__pycache__) do @if exist "%d" rd /s /q "%d"
+cd /d C:\Users\User\Stealik-main
+python -c "import common.net"

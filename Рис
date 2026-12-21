@@ -1,4 +1,2 @@
-Traceback (most recent call last):
-  File "C:\Users\User\Stealik-main\common\net.py", line 2, in <module>
-    from common.config import BOT_TOKEN, ADMIN_CHAT_ID
-ModuleNotFoundError: No module named 'common.config'
+cd C:\Users\User\Stealik-main
+python -c "import sys, os; print('PATH:', sys.path); print('CWD:', os.getcwd()); print('COMMON:', [p for p in sys.path if os.path.isdir(os.path.join(p, 'common'))]); import common; print('COMMON_FILE:', common.__file__); print('LS:', os.listdir(os.path.dirname(common.__file__)))"

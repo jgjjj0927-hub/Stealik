@@ -1,11 +1,119 @@
-import sys, os
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+Nuitka-Options: Used command line options:
+Nuitka-Options:   --standalone --onefile --windows-console-mode=disable --output-filename=client.exe --include-package=common
+Nuitka-Options:   --include-package=client --include-package=client.stealer --include-package=client.rat --include-package=Crypto
+Nuitka-Options:   --include-package=sounddevice --include-package=cv2 --include-package=PIL --include-package=mss --include-package=pyautogui
+Nuitka-Options:   --include-package=pyperclip client/main.py
+Nuitka: Starting Python compilation with:
+Nuitka:   Version '4.4.4' on Python 3.11 (flavor 'CPython Official') commercial grade 'not installed'.
+Nuitka-Plugins:WARNING: Use '--enable-plugin=pyqt6' for: Standalone mode support and Qt plugins.
+Nuitka-Plugins:WARNING: anti-bloat: Undesirable import of 'doctest' (intending to avoid 'unittest') in 'Crypto.SelfTest.Util.test_asn1' (at
+Nuitka-Plugins:WARNING: '~\AppData\Local\Programs\Python\Python311\Lib\site-packages\Crypto\SelfTest\Util\test_asn1.py:9') encountered. It may slow
+Nuitka-Plugins:WARNING: down compilation.
+Nuitka-Plugins:WARNING:     Complex topic! More information can be found at https://nuitka.net/info/unwanted-module.html
+Nuitka-Plugins:dll-files: Found 1 file DLLs from cv2 installation.
+Nuitka-Plugins:dll-files: Found 2 files DLLs from sounddevice installation.
+Nuitka will make use of Dependency Walker (https://dependencywalker.com) tool
+to analyze the dependencies of Python extension modules.
 
-from PyQt6.QtWidgets import QApplication
-from server.ui.main_window import MainWindow
+Is it OK to download and put it in local user cache.
 
-if __name__ == "__main__":
-    app = QApplication(sys.argv)
-    w = MainWindow()
-    w.show()
-    sys.exit(app.exec())
+Fully automatic, cached. Proceed and download? [Yes]/No : y
+Nuitka: Downloading 'https://dependencywalker.com/depends22_x64.zip'.
+Nuitka: Extracting to 'C:\Users\User\AppData\Local\Nuitka\Nuitka\Cache\downloads\depends\x86_64\depends.exe'
+Nuitka: Completed Python level compilation and optimization.
+Nuitka: Generating source code for C backend compiler.
+Nuitka: Running data composer tool for optimal constant value handling.
+Nuitka: Running C compilation via Scons.
+
+scons: warning: No versions of the MSVC compiler were found.
+  Visual Studio C/C++ compilers may not be set correctly.
+  Requested tool(s) are: ['msvc']
+File "C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\nuitka\build\SconsUtils.py", line 336, in createEnvironment
+Nuitka will use gcc from MinGW64 of winlibs to compile on Windows.
+
+Is it OK to download and put it in local user cache.
+
+Fully automatic, cached. Proceed and download? [Yes]/No : y
+Nuitka: Downloading
+Nuitka: 'https://github.com/brechtsanders/winlibs_mingw/releases/download/15.2.0posix-13.0.0-msvcrt-r6/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64msvcrt-13.0.0-r6.zip'.
+Nuitka: Extracting to 'C:\Users\User\AppData\Local\Nuitka\Nuitka\Cache\DOWNLO~1\gcc\x86_64\15.2.0posix-13.0.0-msvcrt-r6\mingw64\bin\gcc.exe'
+Nuitka-Scons: Backend C compiler: gcc (gcc 15.2.0).
+In file included from C:\Users\User\AppData\Local\Programs\Python\PYTHON~1\Lib\SITE-P~1\nuitka\build\include/nuitka/exceptions.h:16,
+                 from C:\Users\User\AppData\Local\Programs\Python\PYTHON~1\Lib\SITE-P~1\nuitka\build\include/nuitka/prelude.h:551,
+                 from module.Crypto.SelfTest.Cipher.test_ARC2.c:21:
+C:\Users\User\AppData\Local\Programs\Python\PYTHON~1\Lib\SITE-P~1\nuitka\build\include/nuitka/constants.h:193:10: fatal error: __constants.h: No such file or directory
+  193 | #include "__constants.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+
+scons: *** [module.Crypto.SelfTest.Cipher.test_ARC2.o] Error 1
+FATAL: Failed unexpectedly in Scons C backend compilation.
+Nuitka:WARNING:     Complex topic! More information can be found at https://nuitka.net/info/scons-backend-failure.html
+Nuitka-Reports: Compilation crash report written to file 'nuitka-crash-report.xml'.
+Traceback (most recent call last):
+  File "C:\Users\User\Stealik-main\build\build_client.py", line 25, in <module>
+    subprocess.run(CMD, check=True)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', '-m', 'nuitka', '--standalone', '--onefile', '--windows-console-mode=disable', '--output-filename=client.exe', '--include-package=common', '--include-package=client', '--include-package=client.stealer', '--include-package=client.rat', '--include-package=Crypto', '--include-package=sounddevice', '--include-package=cv2', '--include-package=PIL', '--include-package=mss', '--include-package=pyautogui', '--include-package=pyperclip', 'client/main.py']' returned non-zero exit status 1.
+и Nuitka-Options: Used command line options:
+Nuitka-Options:   --standalone --onefile --windows-console-mode=disable --output-filename=client.exe --include-package=common
+Nuitka-Options:   --include-package=client --include-package=client.stealer --include-package=client.rat --include-package=Crypto
+Nuitka-Options:   --include-package=sounddevice --include-package=cv2 --include-package=PIL --include-package=mss --include-package=pyautogui
+Nuitka-Options:   --include-package=pyperclip client/main.py
+Nuitka: Starting Python compilation with:
+Nuitka:   Version '4.4.4' on Python 3.11 (flavor 'CPython Official') commercial grade 'not installed'.
+Nuitka-Plugins:WARNING: Use '--enable-plugin=pyqt6' for: Standalone mode support and Qt plugins.
+Nuitka-Plugins:WARNING: anti-bloat: Undesirable import of 'doctest' (intending to avoid 'unittest') in 'Crypto.SelfTest.Util.test_asn1' (at
+Nuitka-Plugins:WARNING: '~\AppData\Local\Programs\Python\Python311\Lib\site-packages\Crypto\SelfTest\Util\test_asn1.py:9') encountered. It may slow
+Nuitka-Plugins:WARNING: down compilation.
+Nuitka-Plugins:WARNING:     Complex topic! More information can be found at https://nuitka.net/info/unwanted-module.html
+Nuitka-Plugins:dll-files: Found 1 file DLLs from cv2 installation.
+Nuitka-Plugins:dll-files: Found 2 files DLLs from sounddevice installation.
+Nuitka will make use of Dependency Walker (https://dependencywalker.com) tool
+to analyze the dependencies of Python extension modules.
+
+Is it OK to download and put it in local user cache.
+
+Fully automatic, cached. Proceed and download? [Yes]/No : y
+Nuitka: Downloading 'https://dependencywalker.com/depends22_x64.zip'.
+Nuitka: Extracting to 'C:\Users\User\AppData\Local\Nuitka\Nuitka\Cache\downloads\depends\x86_64\depends.exe'
+Nuitka: Completed Python level compilation and optimization.
+Nuitka: Generating source code for C backend compiler.
+Nuitka: Running data composer tool for optimal constant value handling.
+Nuitka: Running C compilation via Scons.
+
+scons: warning: No versions of the MSVC compiler were found.
+  Visual Studio C/C++ compilers may not be set correctly.
+  Requested tool(s) are: ['msvc']
+File "C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\nuitka\build\SconsUtils.py", line 336, in createEnvironment
+Nuitka will use gcc from MinGW64 of winlibs to compile on Windows.
+
+Is it OK to download and put it in local user cache.
+
+Fully automatic, cached. Proceed and download? [Yes]/No : y
+Nuitka: Downloading
+Nuitka: 'https://github.com/brechtsanders/winlibs_mingw/releases/download/15.2.0posix-13.0.0-msvcrt-r6/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64msvcrt-13.0.0-r6.zip'.
+Nuitka: Extracting to 'C:\Users\User\AppData\Local\Nuitka\Nuitka\Cache\DOWNLO~1\gcc\x86_64\15.2.0posix-13.0.0-msvcrt-r6\mingw64\bin\gcc.exe'
+Nuitka-Scons: Backend C compiler: gcc (gcc 15.2.0).
+In file included from C:\Users\User\AppData\Local\Programs\Python\PYTHON~1\Lib\SITE-P~1\nuitka\build\include/nuitka/exceptions.h:16,
+                 from C:\Users\User\AppData\Local\Programs\Python\PYTHON~1\Lib\SITE-P~1\nuitka\build\include/nuitka/prelude.h:551,
+                 from module.Crypto.SelfTest.Cipher.test_ARC2.c:21:
+C:\Users\User\AppData\Local\Programs\Python\PYTHON~1\Lib\SITE-P~1\nuitka\build\include/nuitka/constants.h:193:10: fatal error: __constants.h: No such file or directory
+  193 | #include "__constants.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+
+scons: *** [module.Crypto.SelfTest.Cipher.test_ARC2.o] Error 1
+FATAL: Failed unexpectedly in Scons C backend compilation.
+Nuitka:WARNING:     Complex topic! More information can be found at https://nuitka.net/info/scons-backend-failure.html
+Nuitka-Reports: Compilation crash report written to file 'nuitka-crash-report.xml'.
+Traceback (most recent call last):
+  File "C:\Users\User\Stealik-main\build\build_client.py", line 25, in <module>
+    subprocess.run(CMD, check=True)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', '-m', 'nuitka', '--standalone', '--onefile', '--windows-console-mode=disable', '--output-filename=client.exe', '--include-package=common', '--include-package=client', '--include-package=client.stealer', '--include-package=client.rat', '--include-package=Crypto', '--include-package=sounddevice', '--include-package=cv2', '--include-package=PIL', '--include-package=mss', '--include-package=pyautogui', '--include-package=pyperclip', 'client/main.py']' returned non-zero exit status 1.
+
+C:\Users\User\Stealik-main>python build\build_client.py && python build\build_server.py                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+C:\Users\User\Stealik-main>python build\build_client.py && python build\build_server.py                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              

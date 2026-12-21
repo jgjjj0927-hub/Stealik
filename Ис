@@ -1,16 +1,11 @@
-:\Users\User\Stealik-main>python build\build_server.py
-Nuitka-Options: Used command line options:
-Nuitka-Options:   --standalone --onefile --windows-console-mode=disable --output-filename=server.exe
-Nuitka-Options:   --include-package=common --include-package=server --include-package=server.ui --include-package=PyQt6
-Nuitka-Options:   server/main.py
-FATAL: Error, file 'server\main.py' is not found.
-Traceback (most recent call last):
-  File "C:\Users\User\Stealik-main\build\build_server.py", line 18, in <module>
-    subprocess.run(CMD, check=True)
-  File "C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', '-m', 'nuitka', '--standalone', '--onefile', '--windows-console-mode=disable', '--output-filename=server.exe', '--include-package=common', '--include-package=server', '--include-package=server.ui', '--include-package=PyQt6', 'server/main.py']' returned non-zero exit status 1.
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-C:\Users\User\Stealik-main>
+from PyQt6.QtWidgets import QApplication
+from server.ui.main_window import MainWindow
 
-
+if __name__ == "__main__":
+    app = QApplication(sys.argv)
+    w = MainWindow()
+    w.show()
+    sys.exit(app.exec())

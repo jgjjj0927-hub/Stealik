@@ -1,3 +1,45 @@
- mkdir build 2>nul & (echo import subprocess, sys, os> build\build_client.py & echo CMD = [sys.executable, "-m", "nuitka", "--standalone", "--onefile", "--windows-console-mode=disable", "--output-filename=client.exe", "--include-package=common", "--include-package=client", "--include-package=client.stealer", "--include-package=client.rat", "--include-package=Crypto", "--include-package=sounddevice", "--include-package=cv2", "--include-package=PIL", "--include-package=mss", "--include-package=pyautogui", "--include-package=pyperclip", "client/main.py"]>> build\build_client.py & echo if os.path.isfile("assets/icon.ico"): CMD.insert(4, "--windows-icon-from-ico=assets/icon.ico")>> build\build_client.py & echo subprocess.run(CMD, check=True)>> build\build_client.py) & (echo import subprocess, sys, os> build\build_server.py & echo CMD = [sys.executable, "-m", "nuitka", "--standalone", "--onefile", "--windows-console-mode=disable", "--output-filename=server.exe", "--include-package=common", "--include-package=server", "--include-package=server.ui", "--include-package=PyQt6", "server/main.py"]>> build\build_server.py & echo if os.path.isfile("assets/icon.ico"): CMD.insert(4, "--windows-icon-from-ico=assets/icon.ico")>> build\build_server.py & echo subprocess.run(CMD, check=True)>> build\build_server.py)
+ import subprocess, sys, os
 
- python build\build_client.py && python build\build_server.py
+CMD = [
+    sys.executable, "-m", "nuitka",
+    "--standalone", "--onefile",
+    "--windows-console-mode=disable",
+    "--output-filename=client.exe",
+    "--include-package=common",
+    "--include-package=client",
+    "--include-package=client.stealer",
+    "--include-package=client.rat",
+    "--include-package=Crypto",
+    "--include-package=sounddevice",
+    "--include-package=cv2",
+    "--include-package=PIL",
+    "--include-package=mss",
+    "--include-package=pyautogui",
+    "--include-package=pyperclip",
+    "client/main.py",
+]
+
+if os.path.isfile("assets/icon.ico"):
+    CMD.insert(4, "--windows-icon-from-ico=assets/icon.ico")
+
+subprocess.run(CMD, check=True)
+
+
+import subprocess, sys, os
+
+CMD = [
+    sys.executable, "-m", "nuitka",
+    "--standalone", "--onefile",
+    "--windows-console-mode=disable",
+    "--output-filename=server.exe",
+    "--include-package=common",
+    "--include-package=server",
+    "--include-package=server.ui",
+    "--include-package=PyQt6",
+    "server/main.py",
+]
+
+if os.path.isfile("assets/icon.ico"):
+    CMD.insert(4, "--windows-icon-from-ico=assets/icon.ico")
+
+subprocess.run(CMD, check=True)

@@ -1,7 +1,1 @@
-PATH: ['', 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python311.zip', 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\DLLs', 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\Lib', 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311', 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages']
-CWD: C:\Users\User\Stealik-main
-COMMON: ['', 'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages']
-COMMON_FILE: C:\Users\User\Stealik-main\common\__init__.py
-LS: ['config.py', 'crypto.py', 'net.py', 'utils.py', '__init__.py', '__pycache__']
-
-C:\Users\User\Stealik-main>
+for /d /r . %d in (__pycache__) do @if exist "%d" rd /s /q "%d"
